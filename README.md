@@ -4,8 +4,6 @@
 
 ### Colorful dashboard panel for smart firefighter monitoring, simulation, and alert response.
 
-[▶️ Watch the demo video](./Demo-Smart-Fire-Fighter.mp4)
-
 ![Status](https://img.shields.io/badge/status-simulator-orange?style=for-the-badge)
 ![Frontend](https://img.shields.io/badge/frontend-React%20%2B%20Vite-61dafb?style=for-the-badge)
 ![Backend](https://img.shields.io/badge/backend-Express%20%2B%20Socket.IO-2ea44f?style=for-the-badge)
@@ -20,13 +18,29 @@ The current version runs as a **local simulator** so the dashboard, alert logic,
 
 It simulates firefighter wearable readings, shows live status changes, triggers alerts, and gives operators a clear mission-control view of personnel health and risk conditions.
 
-## 🎥 Demo
+## ⚡ Quick Start
 
-The repository includes a full walkthrough video:
+<div align="center">
 
-📌 **[`Demo-Smart-Fire-Fighter.mp4`](./Demo-Smart-Fire-Fighter.mp4)**
+### 🎥 Demo Preview
 
-Use it to understand the dashboard flow, simulated firefighter readings, alert states, and monitoring behavior.
+<video src="./Demo-Smart-Fire-Fighter.mp4" width="360" height="360" controls>
+  Demo video for FireCommand Mission Control.
+</video>
+
+### 🖥️ Run The Dashboard
+
+```bat
+start.bat
+```
+
+```text
+http://localhost:3000
+```
+
+</div>
+
+The demo shows the dashboard flow, simulated firefighter readings, alert states, and monitoring behavior.
 
 ## ✨ Features
 
