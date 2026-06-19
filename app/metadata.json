@@ -1,0 +1,6 @@
+{
+  "name": "FireCommand Mission Control",
+  "description": "Smart Firefighter Wearable Localhost Simulator for mission-critical LoRa IoT logic validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

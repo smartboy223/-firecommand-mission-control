@@ -1,0 +1,12 @@
+# Fire Command Mission Control — prerequisites
+#
+# This is a Node.js application. Runtime libraries are listed in app/package.json.
+# Install them with: cd app && npm install
+#
+# Required:
+#   - Node.js 20 LTS or newer (includes npm): https://nodejs.org/
+#
+# Quick start (Windows): double-click start.bat from the project root.
+# Quick start (CLI):    cd app && npm install && npm run dev
+#
+# Dev server: http://localhost:3000

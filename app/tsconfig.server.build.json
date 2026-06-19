@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "skipLibCheck": true,
+    "allowJs": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "experimentalDecorators": true,
+    "rootDir": ".",
+    "outDir": "./dist-server",
+    "sourceMap": true
+  },
+  "include": ["server.ts", "simulator.ts", "logger.ts", "alertEngine.ts"]
+}

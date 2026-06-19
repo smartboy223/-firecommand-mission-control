@@ -1,0 +1,22 @@
+{
+  "heart_rate": {
+    "warning": 150,
+    "critical": 170
+  },
+  "body_temp": {
+    "warning": 38.5,
+    "critical": 39.5
+  },
+  "co_ppm": {
+    "warning": 50,
+    "critical": 100
+  },
+  "battery": {
+    "warning": 20,
+    "critical": 10
+  },
+  "motion": {
+    "no_movement_critical": true,
+    "fall_critical": true
+  }
+}
