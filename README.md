@@ -18,18 +18,6 @@ The current version runs as a **local simulator** so the dashboard, alert logic,
 
 It simulates firefighter wearable readings, shows live status changes, triggers alerts, and gives operators a clear mission-control view of personnel health and risk conditions.
 
-## 🎥 Video Demo
-
-<div align="center">
-
-<a href="./Demo-Smart-Fire-Fighter.mp4">
-  <img src="./docs/demo-video-card.svg" width="360" height="360" alt="Play the FireCommand Mission Control demo video" />
-</a>
-
-</div>
-
-Click the square preview to play the demo video. It shows the dashboard flow, simulated firefighter readings, alert states, and monitoring behavior.
-
 ## ⚡ Quick Start
 
 <div align="center">
